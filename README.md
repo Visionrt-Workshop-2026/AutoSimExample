@@ -6,9 +6,9 @@ The script consists of three classes, PatientInfo, MouseOperations, and Program.
 MouseOperations consists of methods which can perform actions of a cursor, such as clicking and moving.
 
 Lastly, the Program class is where everything happens.
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Instructions of use
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Start by downloading the script either through "download zip" or "open with visual studio" up in the right corner.
 Once you have it downloaded and placed somewhere on your computer, open the solution (file ending with .sln)
