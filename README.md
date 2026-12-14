@@ -7,7 +7,7 @@ MouseOperations consists of methods which can perform actions of a cursor, such 
 
 Lastly, the Program class is where everything happens.
 
-Instructions of use:
+Instructions of use
 Start by downloading the script either through "download zip" or "open with visual studio" up in the right corner.
 Once you have it downloaded and placed somewhere on your computer, open the solution (file ending with .sln)
 You should now be able to run the script.
