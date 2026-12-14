@@ -6,7 +6,7 @@ The script consists of three classes, PatientInfo, MouseOperations, and Program.
 MouseOperations consists of methods which can perform actions of a cursor, such as clicking and moving.
 
 Lastly, the Program class is where everything happens.
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Instructions of use
 
